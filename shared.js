@@ -56,10 +56,10 @@
       ['refri', 'Refrigerante lata 350ml', 9], ['h2o', 'H2O', 9],
       ['coadop', 'Café coado pequeno', 5], ['coadog', 'Café coado grande', 8], ['coadoleite', 'Café com leite', 9],
       ['expresso', 'Café expresso', 15, 'Acompanha água com gás e bolacha.'],
-      ['choco', 'Chocolate quente', 10], ['chocogelato', 'Chocolate Gelato', 10],
+      ['choco', 'Chocolate quente', 10], ['chocogelato', 'Chocolate Gelado', 10],
       ['uva', 'Suco de uva integral Aurora', 12], ['suco', 'Suco de laranja', 14],
       ['soda', 'Soda Italiana', 14], ['vitamina', 'Vitamina', 14], ['sucoacai', 'Suco de açaí', 16],
-      ['affogato', 'Affogato', 25, 'Sorvete de creme com uma dose de café expresso quente por cima.']
+      ['affogato', 'Affogato', 25, 'Sorvete de creme com uma dose de café expresso quente, chantilly e cobertura de chocolate.']
     ]}
   ];
   var SOON = ['Ciabatta de queijo e cogumelo', 'Ciabatta de salame, queijo e rúcula', 'Ciabatta de salpicão'];
