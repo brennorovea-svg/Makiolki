@@ -58,7 +58,7 @@
       ['expresso', 'Café expresso', 15, 'Acompanha água com gás e bolacha.'],
       ['choco', 'Chocolate quente', 10], ['chocogelato', 'Chocolate Gelado', 10],
       ['uva', 'Suco de uva integral Aurora', 12], ['suco', 'Suco de laranja', 14],
-      ['soda', 'Soda Italiana', 14], ['vitamina', 'Vitamina', 14], ['sucoacai', 'Suco de açaí', 16],
+      ['soda', 'Soda Italiana', 14], ['sucoacai', 'Suco de açaí', 16],
       ['affogato', 'Affogato', 25, 'Sorvete de creme com uma dose de café expresso quente, chantilly e cobertura de chocolate.']
     ]}
   ];
